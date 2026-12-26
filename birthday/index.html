@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<script>
+// ===== EDIT PHOTOS AND CAPTIONS HERE =====
+// Put your photos in a folder called photos beside this HTML file.
+// Change the file name after src and the words after caption, inside the quotes.
+// Example: { src: "photos/trip.png", caption: "That rainy day" },
+// Keep the commas. File names and extensions must match exactly, including capitals.
+// Use short captions for the small frames. Missing photos show sample pictures.
+const polaroids = [
+  // Photo 1 - large
+  { src: "photos\\Screenshot_2026_0706_004229.png", caption: "Tab bhi bacchi thi, aaj bhi hai" },
+  // Photo 2 - left
+  { src: "photos\\Screenshot_2025_1223_200749.png", caption: "A smile that makes ordinary days better" },
+  // Photo 3 - right
+  { src: "photos\\Screenshot_2025_1226_230559.png", caption: "Just being you" },
+  // Photo 4 - large, also used for the camera print
+  { src: "photos\\Screenshot_2025_1226_232625.png", caption: "One for the keepsake box" },
+  // Photo 5 - left
+  { src: "photos\\Screenshot_2025_1226_234859.png", caption: "Some people make ordinary days special" },
+  // Photo 6 - right
+  { src: "photos\\WhatsApp Image 2026-12-26 at 10.11.09 PM.jpeg", caption: "Birthday Gurl" },
+  // Photo 7 - large
+  { src: "photos\\IMG-20260917-WA0239.jpg.jpeg", caption: "Effortlessly pretty, annoyingly adorable" },
+  // Photo 8 - left
+  { src: "photos\\WhatsApp Image 2026-12-26 at 10.05.48 PM.jpeg", caption: "Nazar na lage  apko. 🧿" },
+  // Photo 9 - right
+  { src: "photos\\WhatsApp Image 2026-12-26 at 10.13.02 PM.jpeg", caption: "The only photo i have of us kbhi to kicha lia kr 😇" }
+];
+// CAMERA PRINT - choose a photo number from 1 to 9, or use "photos/special.jpg".
+const cameraPhoto = 4;
+// Edit this line to change the handwritten words on the camera print.
+const cameraCaption = "Yours to keep";
+// ===== END OF PHOTO SETTINGS =====
+</script>
+<title>Happy Birthday, Tashu ♡</title>
+<link rel="stylesheet" href="style.css"></head>
+<body class="garden"><div id="paper"><canvas id="skyline"></canvas></div><main></main><dialog><button class="close" aria-label="Close">×</button><div id="inside"></div></dialog>
+<script src="bouquet.js"></script>
+<script src="garden.js"></script>
+<script src="birthday.js"></script>
+</body></html>

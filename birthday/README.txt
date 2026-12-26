@@ -1,0 +1,1 @@
+Upload index.html, style.css, all three JS files, and the assets, photos and licenses folders to the repository root. Edit the photo list at the top of index.html. The letter and birthday wish are in birthday.js. Check that you have permission to share all photos and messages publicly before enabling Pages.
