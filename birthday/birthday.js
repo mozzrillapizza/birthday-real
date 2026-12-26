@@ -223,7 +223,7 @@ function camera(){
 
  show(head('Capture a Moment','Just for You')+'<p>Tap the camera to print a memory.</p>'+art('camera'))
  let b=$('#camera')
- b.onclick=()=>{b.disabled=true;b.insertAdjacentHTML('beforeend','<span id="print">'+photoTag(cameraPhoto,'A birthday portrait')+captionTag(cameraCaption)+'</span>');$('main p').textContent='Developing your memory…';setTimeout(()=>{$('main p').textContent='A little keepsake for you ♡';next(finale)},1650)}
+ b.onclick=()=>{b.disabled=true;b.insertAdjacentHTML('beforeend','<span id="print">'+photoTag(cameraPhoto,'A birthday portrait')+captionTag(cameraCaption)+'</span>');$('main p').textContent='Developing your memory…';setTimeout(()=>{$('main p').textContent='A little keepsake for you ♡';next(finale,'One Final Suprise')},1650)}
 }
 async function finale(){
  document.body.className='dark'
